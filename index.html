@@ -3,193 +3,134 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Milkfood - Pure & Fresh Dairy Products</title>
+    <title>Milkfood Sale - Pure & Fresh Dairy Products</title>
     <link rel="stylesheet" href="style.css">
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <!-- Header / Navbar -->
-    <header class="site-header">
-        <div class="container nav-wrap">
-            <a href="#" class="brand-logo">
-                <span class="logo-badge">🥛</span> Milkfood
-            </a>
-            <nav class="nav-menu">
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">🥛 Milkfood</a>
+            <nav class="nav-links">
                 <a href="#hero">Home</a>
-                <a href="#highlights">Why Us</a>
-                <a href="#catalog">Our Dairy</a>
-                <a href="#heritage">Heritage</a>
+                <a href="#about">About Us</a>
+                <a href="#products">Products</a>
                 <a href="#contact">Contact</a>
             </nav>
         </div>
     </header>
 
     <!-- Hero Section -->
-    <section id="hero" class="hero-section">
-        <div class="container hero-grid">
-            <div class="hero-text">
-                <span class="hero-tag">✨ 100% Organic & Farm Fresh</span>
-                <h1>Pure Nutrition for Your Family Everyday</h1>
-                <p>Taste the wholesome difference with our hand-selected dairy collection. Fresh milk, rich cultured butter, and organic cheeses delivered straight from green pastures.</p>
-                <div class="hero-cta">
-                    <a href="#catalog" class="btn btn-accent">Explore Dairy Catalog</a>
-                </div>
+    <section id="hero" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1>Pure, Fresh & Farm-Direct Milkfood</h1>
+                <p>Experience the wholesome goodness of 100% natural dairy products delivered straight from our sustainable farms to your doorstep.</p>
+                <a href="#products" class="btn btn-primary">Explore Products</a>
             </div>
-            <div class="hero-visual">
-                <div class="image-frame">
-                    <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=700&q=80" alt="Fresh milk bottle and glass">
-                </div>
-                <div class="floating-badge">
-                    <span>🌟</span>
-                    <div>
-                        <strong>Grade-A Quality</strong>
-                        <p>Zero Preservatives</p>
-                    </div>
-                </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=600&q=80" alt="Fresh Milk bottle and dairy products">
             </div>
         </div>
     </section>
 
-    <!-- Highlights Bar -->
-    <section id="highlights" class="highlights-section">
-        <div class="container highlights-grid">
-            <div class="highlight-item">
-                <div class="h-icon">🌱</div>
-                <h3>Green Pasture Fed</h3>
-                <p>Our cattle graze on pesticide-free, nutrient-dense organic meadows.</p>
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container about-container">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=600&q=80" alt="Green dairy farm pasture">
             </div>
-            <div class="highlight-item">
-                <div class="h-icon">❄️</div>
-                <h3>Cold Chain Sealed</h3>
-                <p>Chilled immediately after milking to lock in natural vitamins and freshness.</p>
-            </div>
-            <div class="highlight-item">
-                <div class="h-icon">🛡️</div>
-                <h3>Rigorously Tested</h3>
-                <p>Subjected to over 30 quality and hygiene checks daily.</p>
+            <div class="about-content">
+                <h2>Committed to Quality & Sustainability</h2>
+                <p>At Milkfood, we believe that great dairy starts with happy cows and pristine pastures. Our farms adhere to the highest standards of animal welfare and environmental sustainability.</p>
+                <ul class="about-list">
+                    <li>✓ 100% Free from preservatives and artificial hormones</li>
+                    <li>✓ Daily rigorous quality and hygiene checks</li>
+                    <li>✓ Eco-friendly packaging practices</li>
+                </ul>
             </div>
         </div>
     </section>
 
-    <!-- Products Catalog Section -->
-    <section id="catalog" class="catalog-section">
+    <!-- Products Section -->
+    <section id="products" class="products">
         <div class="container">
-            <div class="section-heading">
-                <span class="sub-title">Handcrafted Selection</span>
-                <h2>Our Premium Dairy Lineup</h2>
-                <p>Pure, wholesome, and packed with natural goodness for your daily health.</p>
+            <div class="section-title">
+                <h2>Our Premium Products</h2>
+                <p>Handcrafted and tested for supreme quality and nutrition.</p>
             </div>
-            <div class="product-showcase">
+            <div class="product-grid">
                 <!-- Product 1 -->
-                <div class="product-box">
-                    <div class="product-img">
-                        <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=500&q=80" alt="Pure Whole Milk">
-                        <span class="badge-label">Best Seller</span>
-                    </div>
-                    <div class="product-details">
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=400&q=80" alt="Organic Whole Milk">
+                    <div class="product-info">
                         <h3>Organic Whole Milk</h3>
-                        <p class="price-tag">$3.99 / Liter</p>
-                        <p class="desc">Thick, creamy, unadulterated cow's milk rich in calcium and natural proteins.</p>
+                        <p class="price">$3.99 / Liter</p>
+                        <p class="desc">Rich, creamy, and packed with essential nutrients and natural vitamins.</p>
                     </div>
                 </div>
                 <!-- Product 2 -->
-                <div class="product-box">
-                    <div class="product-img">
-                        <img src="https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=500&q=80" alt="Artisan Butter">
-                        <span class="badge-label">Rich & Creamy</span>
-                    </div>
-                    <div class="product-details">
-                        <h3>Golden Cultured Butter</h3>
-                        <p class="price-tag">$4.50 / 250g</p>
-                        <p class="desc">Churned slowly from aged farm cream for an authentic, rich buttery flavor.</p>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=400&q=80" alt="Artisan Butter">
+                    <div class="product-info">
+                        <h3>Artisan Butter</h3>
+                        <p class="price">$4.50 / 250g</p>
+                        <p class="desc">Churned from pure cultured cream for an unmatched buttery flavor.</p>
                     </div>
                 </div>
                 <!-- Product 3 -->
-                <div class="product-box">
-                    <div class="product-img">
-                        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=500&q=80" alt="Probiotic Yogurt">
-                        <span class="badge-label">Live Cultures</span>
-</html>                    </div>
-
-</body>
-                    <div class="product-details">
-                        <h3>Velvety Probiotic Yogurt</h3>
-                        <p class="price-tag">$2.99 / 500g</p>
-                        <p class="desc">Smooth, tangy yogurt packed with active probiotics for optimal digestive health.</p>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=400&q=80" alt="Fresh Creamy Yogurt">
+                    <div class="product-info">
+                        <h3>Fresh Creamy Yogurt</h3>
+                        <p class="price">$2.99 / 500g</p>
+                        <p class="desc">Smooth and probiotic-rich yogurt made fresh daily.</p>
                     </div>
                 </div>
                 <!-- Product 4 -->
-            <div class="container">
-                <p>&copy; 2026 Milkfood Sale. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
-                <div class="product-box">
-        </div>
-        <div class="footer-bottom">
-                    <div class="product-img">
-                        <img src="https://images.unsplash.com/photo-1452195100486-9cc805987862?auto=format&fit=crop&w=500&q=80" alt="Farmhouse Paneer">
-                        <span class="badge-label">Fresh Daily</span>
-                    </div>
-                    <div class="product-details">
-                        <h3>Farmhouse Cottage Paneer</h3>
-                        <p class="price-tag">$5.25 / 400g</p>
-                        <p class="desc">Melt-in-your-mouth soft cottage cheese crafted fresh every single morning.</p>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1452195100486-9cc805987862?auto=format&fit=crop&w=400&q=80" alt="Traditional Paneer / Cheese">
+                    <div class="product-info">
+                        <h3>Farmhouse Paneer</h3>
+                        <p class="price">$5.25 / 400g</p>
+                        <p class="desc">Soft, fresh cottage cheese block ideal for daily cooking and grilling.</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Heritage / About Section -->
-    <section id="heritage" class="heritage-section">
-                <p>✉️ support@milkfoodsale.com</p>
+    <!-- Contact / Footer Section -->
+    <footer id="contact" class="footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <h3>🥛 Milkfood</h3>
+                <p>Bringing nature's finest dairy products to your table since 2010.</p>
             </div>
-        <div class="container heritage-grid">
-            <div class="heritage-image">
-                <img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=700&q=80" alt="Green dairy pasture">
-            </div>
-            <div class="heritage-content">
-                <span class="sub-title">Our Tradition</span>
-                <p>📍 742 Valley Meadow Road, Greenfield</p>
-                <p>📞 +1 (555) 382-9463</p>
-                <h2>Rooted in Purity and Care</h2>
-                <p>Since our establishment, Milkfood has championed sustainable dairy farming. We believe that exceptional dairy products start with content cows, clean water, and rich organic pastures.</p>
-                <div class="stats-container">
-                    <div class="stat-card">
-                        <h4>100%</h4>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#products">Products</a></li>
                 </ul>
             </div>
             <div class="footer-col">
-                <h4>Get in Touch</h4>
-                        <p>Natural Milk</p>
-                    </div>
-                    <div class="stat-card">
-                        <h4>20+</h4>
-                        <p>Partner Farms</p>
-                    <li><a href="#heritage">Heritage</a></li>
-                    <li><a href="#hero">Home</a></li>
-                    <li><a href="#highlights">Why Us</a></li>
-                    <li><a href="#catalog">Our Dairy</a></li>
-                    </div>
-                <h4>Quick Links</h4>
-                <ul>
-                    <div class="stat-card">
-                        <h4>40k+</h4>
-            <div class="footer-col">
-        </div>
-                <p>Bringing nature's finest, most wholesome dairy products straight to your kitchen table.</p>
+                <h4>Contact Us</h4>
+                <p>Address: 123 Dairy Lane, Green Valley</p>
+                <p>Phone: +1 (555) 382-9463</p>
+                <p>Email: support@milkfoodsale.com</p>
             </div>
-    </section>
-                <h3>🥛 Milkfood</h3>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Milkfood Sale. All rights reserved.</p>
+        </div>
+    </footer>
 
-        <div class="container footer-grid">
-            <div class="footer-col">
-    <!-- Footer Section -->
-    <footer id="contact" class="site-footer">
-                        <p>Loyal Buyers</p>
-                    </div>
+</body>
+</html>
