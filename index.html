@@ -21,7 +21,7 @@
                 <a href="#about">About Us</a>
                 <a href="products.html">Products</a>
                 <a href="#contact">Contact</a>
-                <a href="#cart" class="cart-btn" onclick="openCart()">🛒 Cart (<span id="cart-count">0</span>)</a>
+                <a href="cart.html" class="cart-btn">🛒 Cart (<span id="cart-count">0</span>)</a>
                 <a href="signup.html" class="btn btn-login" style="text-decoration: none; display: inline-block;">Login / Sign Up</a>
             </nav>
         </div>
@@ -221,6 +221,18 @@
         window.onclick = function(event) {
             if (event.target.classList.contains('modal')) {
                 event.target.style.display = 'none';
+            }
+        }
+    </script>
+<script>
+        document.addEventListener('DOMContentLoaded', updateCartCount);
+
+        function updateCartCount() {
+            const cart = JSON.parse(localStorage.getItem('milkfood_cart')) || [];
+            const totalCount = cart.reduce((sum, item) => sum + item.quantity, 0);
+            const countElement = document.getElementById('cart-count');
+            if (countElement) {
+                countElement.innerText = totalCount;
             }
         }
     </script>
