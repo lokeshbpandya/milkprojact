@@ -461,3 +461,69 @@ html {
 .hidden {
     display: none;
 }
+/* ==========================================================================
+   Developer X Update: Dedicated Products Page Styles
+   ========================================================================== */
+
+.active-nav {
+    color: var(--primary-color) !important;
+    font-weight: 700 !important;
+}
+
+.products-banner {
+    background: linear-gradient(135deg, var(--primary-color) 0%, #1A3420 100%);
+    color: #FFFFFF;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.products-banner h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.products-banner p {
+    font-size: 1.1rem;
+    color: var(--accent-color);
+}
+
+.catalog-section {
+    padding-top: 40px;
+}
+
+/* Category Filter Buttons */
+.category-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 10px 22px;
+    border: 2px solid var(--primary-color);
+    background-color: transparent;
+    color: var(--primary-color);
+    border-radius: 25px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background-color: var(--primary-color);
+    color: #FFFFFF;
+}
+
+/* Add to Cart button inside card */
+.add-cart-btn {
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
