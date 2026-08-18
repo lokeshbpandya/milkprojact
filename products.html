@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Milkfood - All Dairy Products</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">🥛 Milkfood</a>
+            <nav class="nav-links">
+                <a href="index.html#hero">Home</a>
+                <a href="index.html#about">About Us</a>
+                <a href="products.html" class="active-nav">Products</a>
+                <a href="index.html#contact">Contact</a>
+                <a href="#cart" class="cart-btn" onclick="openCart()">🛒 Cart (<span id="cart-count">0</span>)</a>
+                <button class="btn btn-login" onclick="openAuthModal()">Login / Sign Up</button>
+            </nav>
+        </div>
+    </header>
+
+    <section class="products-banner">
+        <div class="container">
+            <h1>Our Complete Dairy Range</h1>
+            <p>100% Organic, Freshly Sourced & Delivered Daily to Your Doorstep</p>
+        </div>
+    </section>
+
+    <section class="products catalog-section">
+        <div class="container">
+            
+            <div class="category-tabs">
+                <button class="filter-btn active" onclick="filterCategory('all')">All Products</button>
+                <button class="filter-btn" onclick="filterCategory('milk')">Milk & Curd</button>
+                <button class="filter-btn" onclick="filterCategory('butter')">Butter & Ghee</button>
+                <button class="filter-btn" onclick="filterCategory('cheese')">Paneer & Cheese</button>
+            </div>
+
+            <div class="product-grid">
+                
+                <div class="product-card" data-category="milk">
+                    <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=400&q=80" alt="Organic Whole Milk">
+                    <div class="product-info">
+                        <h3>Organic Whole Milk</h3>
+                        <p class="price">₹120 / Liter</p>
+                        <p class="desc">Rich, creamy, and packed with essential nutrients and natural vitamins.</p>
+                        <button class="btn btn-primary add-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="butter">
+                    <img src="https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=400&q=80" alt="Artisan Butter">
+                    <div class="product-info">
+                        <h3>Artisan Desi Butter</h3>
+                        <p class="price">₹210 / 250g</p>
+                        <p class="desc">Churned from pure cultured cream for an authentic taste.</p>
+                        <button class="btn btn-primary add-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="milk">
+                    <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=400&q=80" alt="Fresh Creamy Curd">
+                    <div class="product-info">
+                        <h3>Fresh Creamy Curd (Dahi)</h3>
+                        <p class="price">₹85 / 500g</p>
+                        <p class="desc">Smooth, probiotic-rich curd made fresh every morning.</p>
+                        <button class="btn btn-primary add-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="cheese">
+                    <img src="https://images.unsplash.com/photo-1452195100486-9cc805987862?auto=format&fit=crop&w=400&q=80" alt="Fresh Paneer">
+                    <div class="product-info">
+                        <h3>Farmhouse Fresh Paneer</h3>
+                        <p class="price">₹180 / 400g</p>
+                        <p class="desc">Soft cottage cheese blocks ideal for grilling and curries.</p>
+                        <button class="btn btn-primary add-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="butter">
+                    <img src="https://images.unsplash.com/photo-1628088062854-d1870b4553da?auto=format&fit=crop&w=400&q=80" alt="Pure Cow Ghee">
+                    <div class="product-info">
+                        <h3>Pure A2 Cow Ghee</h3>
+                        <p class="price">₹650 / 500ml</p>
+                        <p class="desc">Traditional bilona method ghee with rich aroma and granary texture.</p>
+                        <button class="btn btn-primary add-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="milk">
+                    <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=400&q=80" alt="Flavored Badam Milk">
+                    <div class="product-info">
+                        <h3>Badam & Kesar Milk</h3>
+                        <p class="price">₹60 / 200ml</p>
+                        <p class="desc">Chilled, slow-cooked milk infused with real almonds and saffron.</p>
+                        <button class="btn btn-primary add-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <h3>🥛 Milkfood</h3>
+                <p>Bringing nature's finest dairy products to your table since 2010.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html#hero">Home</a></li>
+                    <li><a href="index.html#about">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <p>Address: 123 Dairy Lane, Green Valley</p>
+                <p>Phone: +91 98765 43210</p>
+                <p>Email: support@milkfoodsale.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Milkfood Sale. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function filterCategory(category) {
+            const cards = document.querySelectorAll('.product-card');
+            const buttons = document.querySelectorAll('.filter-btn');
+
+            buttons.forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+
+            cards.forEach(card => {
+                if (category === 'all' || card.dataset.category === category) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+    </script>
+</body>
+</html>
